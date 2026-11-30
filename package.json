@@ -1,0 +1,11 @@
+{
+  "name": "papelitos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Meté opciones en una bolsa y sacá una al azar. PWA instalable, funciona sin conexión.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  }
+}
